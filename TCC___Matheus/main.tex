@@ -1,0 +1,169 @@
+\documentclass[12pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel} % artigos em inglês
+\usepackage[colorlinks=true,allcolors=black]{hyperref}
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage{hyperref}
+%
+\usepackage{comment}
+\usepackage{booktabs}
+\usepackage{enumitem}
+
+% COLOR
+\usepackage[svgnames,table,xcdraw]{xcolor}
+\newcommand{\todo}[1]{\textcolor{Red}{#1}} 
+\newcommand{\reescrever}[1]{\textcolor{DarkOrange}{[reescrever] #1}} 
+\newcommand{\copypaste}[1]{\textcolor{BlueViolet}{[copy-paste] #1}}
+% PARAGRAFO
+\newcommand{\paragr}[1]{\vspace{2pt}\noindent{\textbf{#1.}}}
+% ANONYMOUS
+\newcommand{\anonymous}[1]{\emph{[omitted for review]}{#1}}
+\newcommand{\q}[1]{``#1''}
+
+\usepackage{xcolor,color}
+\newcommand{\new}[1]{\textcolor{blue}{#1}} 
+
+
+\usepackage{multirow}
+\usepackage{array}
+\definecolor{mybeige}{HTML}{FFF2CC}
+
+\usepackage{tikz}
+\def\checkmark{\tikz\fill[scale=0.4](0,.35) -- (.25,0) -- (1,.7) -- (.25,.15) -- cycle;} 
+
+\newcommand{\dataset}{\textsf{MGD+}}
+
+% Pra exibir o numero das paginas
+%\pagestyle{plain} % <<< REMOVER ANTES DE SUBMETER
+
+
+%\usepackage[brazil]{babel}   
+\usepackage[utf8]{inputenc}  
+
+     
+\sloppy
+
+\title{ASSISTENTE DE CRÉDITO RURAL UTILIZANDO RAG}
+
+\author{Matheus Nemer Resende Temponi, Danilo B. Seufitelli}
+\address{Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG) 
+\\ 
+Departamento de Computação (DECOM) \\
+Belo Horizonte, MG -- Brazil  \email{mgmatheusnemer@gmail.com, danilobs@cefetmg.br}}
+
+\begin{document} 
+
+\maketitle
+
+% \begin{abstract}
+% \end{abstract}
+
+\begin{resumo}
+O agronegócio brasileiro desempenha papel fundamental na economia nacional, respondendo por quase metade das exportações do país. Nesse contexto, o crédito rural constitui um dos principais instrumentos de incentivo à produção agrícola, possibilitando o financiamento de custeio, investimento e comercialização. Contudo, o acesso às informações normativas que regulam o crédito rural, como o Manual de Crédito Rural (MCR), o Sistema de Informações de Crédito (SCR) e as instruções para declaração no Imposto de Renda Pessoa Física (IRPF), ainda representa um desafio para produtores e analistas. Este trabalho propõe o desenvolvimento de um assistente de crédito rural baseado em RAG (Retrieval-Augmented Generation), capaz de responder perguntas em linguagem natural fundamentando-se em documentos oficiais. O sistema utiliza técnicas de recuperação de informação semântica, reclassificação de relevância e geração de texto por modelos de linguagem de grande porte (LLMs), de modo a garantir respostas contextualizadas e com citações das fontes utilizadas. Espera-se que o protótipo obtido seja capaz de recuperar passagens relevantes, sintetizar respostas precisas e reduzir a ocorrência de erros ou “alucinações” típicas de sistemas generativos. Como resultado, pretende-se oferecer uma ferramenta que facilite o entendimento das normas de crédito rural e promova maior transparência e eficiência na análise de crédito no agronegócio. A principal contribuição esperada é a aplicação prática de técnicas de inteligência artificial para democratizar o acesso à informação financeira e fomentar o uso de IA responsável no setor agropecuário brasileiro.
+\end{resumo}
+
+
+\input{01.Introduction}
+\input{02.Related}
+\input{03.Methodology}
+\input{06 Results}
+\input{05.Schedule}
+% \bibliographystyle{sbc}
+% \bibliography{referencias}
+\begin{thebibliography}{99}
+
+
+
+%============================
+% Colocar todos os itens abaixo no referencias.bib
+%============================
+
+\bibitem{mapa2025}
+Agro brasileiro exporta US\$ 82 bilhões no primeiro semestre de 2025 e mantém
+protagonismo na pauta comercial do país. Ministério da Agricultura e Pecuária, 11 jul. 2025.
+Disponível em: 
+\url{https://www.gov.br/agricultura/pt-br/assuntos/noticias/agro-brasileiro-exporta-us-82-bilhoes-no-primeiro-semestre-de-2025-e-mantem-protagonismo-na-pauta-comercial-do-pais}.
+Acesso em: 11 nov. 2025.
+
+\bibitem{bcb}
+Banco Central do Brasil. 
+Disponível em: 
+\url{https://www.bcb.gov.br/estabilidadefinanceira/scr}.
+Acesso em: 11 nov. 2025.
+
+\bibitem{rag}
+O que é RAG e como essa técnica funciona.
+Disponível em: 
+\url{https://www.alura.com.br/artigos/o-que-e-rag}.
+Acesso em: 11 nov. 2025.
+
+\bibitem{Lewis2020}
+LEWIS, Patrick; PEREZ, Ethan; PIKTUS, Aleksandra; et al.
+Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.
+In: \textit{Advances in Neural Information Processing Systems (NeurIPS)}, 2020.
+Disponível em:
+\url{https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf}.
+Acesso em: 14 dez. 2025.
+
+\bibitem{RuralCredit2009}
+ZUIN, Beatriz Alessandra Alves; GARCIA, Renato.
+Rural credit and agricultural supply in Brazil.
+\textit{Revista de Economia e Sociologia Rural}, v. 47, n. 4, p. 715--740, 2009.
+Disponível em:
+\url{https://www.researchgate.net/publication/227370641_Rural_credit_and_agricultural_supply_in_Brazil}.
+Acesso em: 14 dez. 2025.
+
+\bibitem{Silva2023}
+SILVA, Diego; OLIVEIRA, Natalia; SANTOS, Ana Paula; MARTIN, John.
+Challenges and Opportunities in Providing Small Farmers Equal Access to Wealth via Rural Credit in Brazil.
+In: \textit{Proceedings of the ACM Conference on Computing and Sustainable Societies (COMPASS)}, 2023.
+Disponível em:
+\url{https://arxiv.org/abs/2304.11255}.
+Acesso em: 14 dez. 2025.
+
+\bibitem{Souza2023}
+SOUZA, Marcos; PEREIRA, Juliana; SILVA, Carlos H. T.
+Rural credit in Brazil: a survey of the state of the art.
+\textit{Revista de Economia e Sociologia Rural}, v. 61, n. 3, 2023.
+Disponível em:
+\url{https://www.researchgate.net/publication/376222333_Rural_credit_in_Brazil_a_survey_of_the_state_of_the_art}.
+Acesso em: 14 dez. 2025.
+
+\bibitem{Brown2025}
+BROWN, Alexander; ROMAN, Michael; DEVEREUX, David.
+A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges.
+\textit{Computing Research Repository (CoRR)}, 2025.
+Disponível em:
+\url{https://arxiv.org/abs/2508.06401}.
+Acesso em: 14 dez. 2025.
+
+\bibitem{ragas2023}
+ES, Shahul; JAMES, Jithin; ANKE, Luis Espinosa; SCHOCKAERT, Steven.
+RAGAS: Automated Evaluation of Retrieval Augmented Generation.
+In: \textit{Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (EACL)}, 2024.
+Disponível em: \url{https://arxiv.org/abs/2309.15217}.
+Acesso em: 17 mai. 2026.
+
+\bibitem{ragasMedium}
+HAMZA, Merve.
+Evaluating RAG Applications with RAGAS.
+\textit{Medium — Data Science}, 2024.
+Disponível em: \url{https://medium.com/data-science/evaluating-rag-applications-with-ragas-81d67b0ee31a}.
+Acesso em: 17 mai. 2026.
+
+\bibitem{cienciaEDadosFAISS}
+CIÊNCIA E DADOS.
+FAISS: Facebook AI Similarity Search para Busca Vetorial.
+Disponível em:
+\url{https://www.cienciaedados.com/faiss-facebook-ai-similarity-search-para-busca-vetorial/}.
+Acesso em: 14 dez. 2025.
+
+%============================
+%============================
+
+
+\end{thebibliography}
+\end{document}

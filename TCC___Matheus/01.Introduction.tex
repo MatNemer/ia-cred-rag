@@ -1,0 +1,30 @@
+\section{Introdução}\label{sec:intro}
+O agronegócio é um dos pilares da economia brasileira, responsável por quase metade das exportações e por sustentar grande parte do superávit da balança comercial. Mesmo diante de oscilações nos preços internacionais de commodities, o setor mantém elevada competitividade devido à sua capacidade de diversificação produtiva e à adoção crescente de tecnologias. Segundo dados do Ministério da Agricultura e Pecuária (2025), o Brasil exportou aproximadamente US\$ 82 bilhões no primeiro semestre de 2025, o que reforça a relevância estratégica do setor para o país. Nesse cenário, o crédito rural exerce papel essencial como instrumento de fomento à produção, permitindo que produtores financiem atividades de custeio, investimento e comercialização~\cite{mapa2025}.
+
+Entretanto, o acesso a informações normativas e financeiras de forma clara e consolidada ainda constitui um obstáculo significativo. Documentos como o Manual de Crédito Rural (MCR), o Sistema de Informações de Crédito (SCR) do Banco Central e as instruções para declaração de dívidas e ônus reais no Imposto de Renda Pessoa Física (IRPF) são extensos, complexos e frequentemente atualizados. Essa realidade dificulta a compreensão por parte de produtores rurais e profissionais do setor, que muitas vezes dependem de intermediários ou consultorias para interpretar as regras aplicáveis a suas operações financeiras~\cite{bcb}.
+
+Com o avanço das técnicas de Inteligência Artificial e do Processamento de Linguagem Natural, surgem novas abordagens para transformar dados não estruturados em conhecimento acessível. Entre elas, destaca-se o \textit{Retrieval-Augmented Generation} (RAG), uma arquitetura que combina a busca de informações em bases documentais com a geração de respostas em linguagem natural por meio de modelos de grande porte (LLMs) \cite{rag}. Essa técnica possibilita que sistemas conversem de forma contextualizada, citando trechos originais dos documentos consultados, o que reduz o risco de respostas incorretas ou inventadas.
+
+Este trabalho apresenta o desenvolvimento de um assistente interativo de crédito rural baseado em RAG, voltado à compreensão e explicação de normas e procedimentos relacionados ao crédito rural e à gestão de informações financeiras do produtor. O sistema foi construído a partir de um corpus documental composto por fontes oficiais, como MCR, SCR, cartilhas da CNA/SENAR e instruções normativas do IRPF, as quais foram processadas, segmentadas e indexadas. O pipeline RAG implementado compreende três etapas principais: recuperação semântica por \textit{embeddings} vetoriais com índice FAISS, reclassificação de relevância por \textit{cross-encoder} e geração de respostas fundamentadas por LLM. Uma interface interativa de chat, permite que usuários formulem perguntas em linguagem natural e recebam respostas contextualizadas acompanhadas das respectivas citações~\cite{rag}.
+
+A principal justificativa deste trabalho está na relevância social e tecnológica da aplicação. Ao unir o poder dos modelos de linguagem com a rastreabilidade da busca documental, o sistema contribui para democratizar o acesso às informações financeiras e normativas do agronegócio, promovendo maior eficiência e transparência no processo de análise de crédito. Do ponto de vista acadêmico, o trabalho oferece uma aplicação prática e contextualizada da técnica de RAG, constituindo uma base de experimentação para futuras pesquisas sobre IA explicável e assistentes de decisão no domínio agrícola.
+
+\subsection*{Objetivos}
+
+O objetivo geral deste trabalho é desenvolver e avaliar um assistente conversacional baseado em RAG capaz de responder perguntas sobre crédito rural com fundamentação em documentos oficiais, por meio de uma interface de chat acessível ao usuário final.
+
+Para alcançar esse objetivo, os seguintes objetivos específicos foram definidos e implementados:
+
+\begin{itemize}
+    \item Construir e preparar um corpus documental a partir de fontes oficiais do domínio do crédito rural, incluindo o MCR, o SCR, cartilhas da CNA/SENAR e instruções normativas do IRPF, com segmentação em \textit{chunks} e enriquecimento com metadados de rastreabilidade;
+
+    \item Implementar um pipeline de recuperação semântica baseado em \textit{sentence embeddings} e índice vetorial FAISS, complementado por um estágio de \textit{reranking} via \textit{cross-encoder} para aprimorar a precisão dos trechos selecionados;
+
+    \item Integrar três provedores de LLM gratuitos e distintos — Ollama (execução local), Groq e Mistral AI (serviços em nuvem) — por meio de uma arquitetura baseada em padrão \textit{strategy}, permitindo a substituição transparente de modelos;
+
+    \item Desenvolver uma interface interativa de chat com Streamlit que suporta modo de consulta com modelo único, com geração de resposta em \textit{streaming}, e modo comparativo, no qual a mesma pergunta é processada simultaneamente por múltiplos modelos, facilitando a análise comparativa das respostas;
+
+    \item Avaliar a qualidade das respostas geradas pelo sistema por meio de critérios de relevância, precisão, \textit{recall} e completude, aplicados a um conjunto representativo de perguntas do domínio do crédito rural.
+\end{itemize}
+
+O restante do trabalho está organizado da seguinte forma. A Seção~\ref{sec:related} apresenta os trabalhos relacionados, discutindo estudos que abordam o uso de técnicas computacionais, inteligência artificial e recuperação de informação no contexto do agronegócio e do crédito rural. A Seção~\ref{sec:method} descreve a metodologia adotada, detalhando as etapas de construção do corpus documental, indexação semântica, reclassificação de relevância, geração de respostas fundamentadas e avaliação experimental do sistema. Na Seção~\ref{sec:results} são apresentados os resultados obtidos, incluindo a caracterização do corpus e as contribuições do uso da arquitetura RAG no domínio analisado. Por fim, a Seção~\ref{sec:schedule} apresenta o cronograma de atividades, indicando as etapas de desenvolvimento e finalização do trabalho.

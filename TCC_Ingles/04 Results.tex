@@ -1,0 +1,81 @@
+\section{Resultados}\label{sec:results}
+
+Esta seção apresenta os resultados obtidos ao longo do desenvolvimento do trabalho, organizados de acordo com os cinco objetivos específicos definidos na Seção~\ref{sec:intro}.
+
+\paragr{Corpus Documental Estruturado} Em atendimento ao primeiro objetivo específico, foi construído um \textit{corpus} documental composto por fontes oficiais do domínio de crédito rural no Brasil. Os documentos selecionados incluem o Manual de Crédito Rural (MCR) — representado por sua resolução de autorização para operar crédito rural —, cartilhas técnicas sobre crédito de custeio, comercialização e capital de giro, além do material didático \textit{Finanças e Crédito no Agronegócio Brasileiro} (Módulos 9 a 13), publicado pela CNA/SENAR. Após a coleta, todos os documentos foram convertidos para texto bruto via PyMuPDF, segmentados em \textit{chunks} de até 512 caracteres com sobreposição de 64 caracteres e enriquecidos com metadados de rastreabilidade (fonte, página e identificador único). O corpus resultante totaliza 20 \textit{chunks} armazenados em formato JSON, constituindo a base de conhecimento sobre a qual o pipeline RAG opera.
+
+\paragr{Pipeline RAG com Recuperação Semântica e Reranking} Em atendimento ao segundo objetivo específico, foi implementado um pipeline completo de RAG com dois estágios de recuperação. No primeiro estágio, todos os \textit{chunks} do corpus foram transformados em vetores pelo modelo \texttt{paraphrase-multilingual-mpnet-base-v2} e indexados com o FAISS (\textit{IndexFlatIP} com \textit{IndexIDMap2}), permitindo buscas por similaridade semântica com produto interno em vetores L2-normalizados. No segundo estágio, os 20 \textit{chunks} recuperados são submetidos ao modelo \textit{cross-encoder} \texttt{mmarco-mMiniLMv2-L12-H384-v1}, que reclassifica os pares \textit{(pergunta, trecho)} e retorna os 5 mais relevantes ao gerador.
+
+Os resultados da avaliação experimental confirmam a eficácia dessa combinação. A Tabela~\ref{tab:metrics_global} apresenta as métricas médias calculadas sobre o \textit{benchmark} de 61 perguntas, avaliadas pelo método RAGAS com Groq como LLM juiz (LLaMA 3.1 8B). O sistema atingiu MRR de 0,7181, indicando que o primeiro trecho relevante aparece, em média, nas duas primeiras posições do ranking. A Precision@5 foi de 0,5333 e o Recall@5 de 0,5222, com F1@5 de 0,4591. Ao ampliar para $k=10$, o Recall sobe para 0,8142, evidenciando que a grande maioria dos trechos relevantes é recuperada quando se considera os dez primeiros resultados.
+
+\begin{table}[tb]
+\centering
+\caption{Métricas médias de recuperação — Ollama (LLaMA 3.2), 11 perguntas.}
+\label{tab:metrics_global}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{k} & \textbf{Precision@k} & \textbf{Recall@k} & \textbf{F1@k} & \textbf{MRR} \\
+\midrule
+1  & 0,5833 & 0,1064 & 0,1742 & \multirow{4}{*}{0,7181} \\
+3  & 0,5556 & 0,2928 & 0,3527 & \\
+5  & 0,5333 & 0,5222 & 0,4591 & \\
+10 & 0,4750 & 0,8142 & 0,5362 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A Tabela~\ref{tab:metrics_categoria} detalha os resultados por categoria temática do \textit{benchmark}. Perguntas das categorias GERAL e MCR obtiveram os melhores desempenhos médios, ao passo que questões da categoria IRPF apresentaram métricas menores, reflexo da ausência de documentos normativos específicos da Receita Federal no corpus atual.
+
+\begin{table}[tb]
+\centering
+\caption{Métricas médias por categoria — Precision@5, Recall@5, F1@5 e MRR.}
+\label{tab:metrics_categoria}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Categoria} & \textbf{P@5} & \textbf{R@5} & \textbf{F1@5} & \textbf{MRR} \\
+\midrule
+MCR   & 0,52 & 0,50 & 0,49 & 0,77 \\
+SCR   & 0,60 & 0,64 & 0,38 & 0,63 \\
+IRPF  & 0,30 & 0,42 & 0,35 & 0,60 \\
+GERAL & 0,67 & 0,55 & 0,54 & 0,78 \\
+\midrule
+\textbf{Média} & \textbf{0,53} & \textbf{0,52} & \textbf{0,46} & \textbf{0,72} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A Figura~\ref{fig:metrics_plot} ilustra as métricas de recuperação para diferentes valores de $k$, evidenciando o crescimento do Recall à medida que $k$ aumenta e a relativa estabilidade da Precision nos primeiros resultados.
+
+\begin{figure}[tb]
+    \centering
+    % Copiar o arquivo data/evaluation/metrics_plot.png para img/
+    \includegraphics[width=\textwidth]{img/metrics_plot_ollama.png}
+    \caption{Métricas de recuperação do sistema RAG para diferentes valores de $k$ — Ollama (LLaMA 3.2).}
+    \label{fig:metrics_plot}
+\end{figure}
+
+\paragr{Integração de Múltiplos Provedores LLM} Em atendimento ao terceiro objetivo específico, foram integrados três provedores de modelos de linguagem com acesso gratuito: Ollama, para execução local sem dependência de conexão à internet ou chaves de API; Groq, serviço em nuvem com modelos da família LLaMA; e Mistral AI, serviço em nuvem com modelos proprietários e de código aberto. A integração foi realizada por meio de uma arquitetura baseada no padrão \textit{strategy}, na qual todos os provedores implementam a mesma interface abstrata \texttt{BaseLLMProvider}. Essa abordagem permite a substituição transparente de modelos sem alteração no restante do pipeline, além de facilitar a adição de novos provedores. Cada provedor suporta geração de resposta síncrona e em modo \textit{streaming}, mantendo consistência no comportamento independentemente do modelo utilizado.
+
+A métrica de \textit{faithfulness} — avaliada pelo método RAGAS, no qual o LLM juiz (Groq) determina a proporção das afirmações da resposta verificáveis nos trechos recuperados — atingiu \todo{inserir valor após execução do benchmark RAGAS} para o Ollama. Essa abordagem substitui a estimativa heurística por um julgamento semântico mais robusto, capaz de identificar alucinações que não seriam detectadas por simples correspondência de termos. A Figura~\ref{fig:comparison_plot} apresentará a comparação dessa e das demais métricas entre os três provedores.
+
+\begin{figure}[tb]
+    \centering
+    \includegraphics[width=\textwidth]{img/comparison_plot.png}
+    \caption{Comparação de métricas entre os provedores Ollama, Groq e Mistral.}
+    \label{fig:comparison_plot}
+\end{figure}
+
+\paragr{Interface Interativa de Chat} Em atendimento ao quarto objetivo específico, foi desenvolvida uma interface de chat com Streamlit que oferece dois modos de operação. No \textbf{modo de modelo único}, o usuário seleciona um dos três provedores disponíveis e recebe a resposta em tempo real por meio de \textit{streaming}, com exibição progressiva dos tokens gerados e apresentação das fontes documentais ao final da resposta. No \textbf{modo comparativo}, a mesma pergunta é enviada simultaneamente a múltiplos modelos selecionados pelo usuário, com execução paralela via \textit{threads}; as respostas são exibidas lado a lado em colunas dinâmicas, permitindo a comparação direta do conteúdo e da qualidade de cada modelo. Para cada resposta, a interface exibe os trechos do corpus que embasaram a geração, com indicação da fonte, número da página e pontuação de relevância atribuída pelo \textit{cross-encoder}.
+
+\begin{figure}[tb]
+    \centering
+    \includegraphics[width=\textwidth]{img/assistente.png}
+    \caption{Interface Interativa do Assistente de Crédito Rural}
+    \label{fig:comparison_plot}
+\end{figure}
+
+\paragr{Avaliação Experimental do Sistema} Em atendimento ao quinto objetivo específico, o sistema foi avaliado por meio de um \textit{benchmark} de 61 perguntas representativas do domínio do crédito rural, distribuídas em nove categorias temáticas (MCR, SCR, IRPF, AUTORIZAÇÃO, FUNCAFÉ, ANÁLISE, INSTRUMENTOS, GARANTIAS e GERAL), adotando o método RAGAS \cite{ragas2023,ragasMedium} com o Groq como LLM juiz. O Groq foi selecionado por apresentar o menor tempo médio de resposta nos testes comparativos realizados na interface interativa, o que garante maior eficiência na execução das 183 chamadas ao juiz necessárias para avaliar o conjunto completo (três por pergunta: faithfulness, context precision e context recall).
+
+A avaliação revelou comportamentos distintos conforme a cobertura do corpus. Perguntas cujos tópicos estavam diretamente cobertos pelos documentos indexados obtiveram desempenho superior em Precision@5 e Recall@5, enquanto categorias com menor representação no corpus — como IRPF e SCR — apresentaram métricas inferiores, reflexo da ausência de documentos normativos completos da Receita Federal e do Banco Central. Em contraste, perguntas sobre temas não indexados resultaram em resposta de recusa fundamentada — ``Não encontrei essa informação nos documentos disponíveis'' —, comportamento esperado e desejável em um sistema RAG que prioriza rastreabilidade sobre geração especulativa.
+
+Esses resultados indicam que o pipeline RAG implementado é eficaz para o domínio coberto pelo corpus atual, com MRR de \todo{valor} e F1@5 médio de \todo{valor}, e que sua capacidade de resposta aumenta proporcionalmente à abrangência dos documentos indexados. A adoção do método RAGAS para avaliação representa um avanço em relação a abordagens baseadas em correspondência lexical, pois permite mensurar semanticamente a qualidade da recuperação e da geração sem depender de anotações manuais de relevância. A principal limitação identificada é a ausência, no corpus, do MCR completo e das instruções normativas do IRPF, o que reduz o desempenho nas categorias correspondentes.

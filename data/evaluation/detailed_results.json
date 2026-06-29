@@ -1,0 +1,770 @@
+[
+  {
+    "question_id": "MCR_001",
+    "question": "O que é o Manual de Crédito Rural (MCR) e qual sua finalidade?",
+    "category": "MCR",
+    "answer": "Não encontrei essa informação nos documentos disponíveis.",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 230,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.2977,
+        "text_preview": "12.3 Cédula de produto rural \nA Cédula de Produto Rural (CPR) é um título de crédito criado pela Lei nº 8.929/1994 com o \nobjetivo de viabilizar e ampliar o financiamento da produção agropecuária no Brasil. Ela funciona \ncomo um compromisso formal assumido por um produtor rural ou cooperativa de ent..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 222,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.5018,
+        "text_preview": "rural. \n12.1 O contrato de crédito \nO contrato de crédito é o instrumento jurídico central que formaliza a concessão de recursos \nfinanceiros, bens ou insumos a um tomador, mediante condições previamente acordadas entre as \npartes. No contexto do agronegócio, esse contrato ganha contornos específico..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 244,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.9937,
+        "text_preview": "cobrança. \nA CPR financeira, por outro lado, é um título de crédito criado especificamente para o setor \nagropecuário, com base na Lei nº 8.929/1994. Ela funciona como uma confissão de dívida líquida, \ncerta e exigível, independentemente da entrega do produto ou da safra. Ou seja, uma vez emitida e ..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 301,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.2428,
+        "text_preview": "Crédito e Finanças no Agronegócio Brasileiro \n \n \nÉ proibida a reprodução deste material \n301 \n              \n• CPRs (Cédulas de Produto Rural) - A CPR é o principal título jurídico de crédito rural. Ela \ntransforma o compromisso de pagamento do produtor em um título formal com força \nexecutiva. Exi..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 91,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.29,
+        "text_preview": "Crédito e Finanças no Agronegócio Brasileiro \n \n \nÉ proibida a reprodução deste material \n91 \n              \nA ficha de cadastro é um instrumento estruturado utilizado para reunir, organizar e padronizar as \ninformações essenciais sobre o produtor rural no processo de análise de crédito. Ela funcion..."
+      }
+    ],
+    "metrics": {
+      "mrr": 0.5,
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "f1@1": 0.0,
+      "precision@3": 0.3333,
+      "recall@3": 0.0909,
+      "f1@3": 0.1429,
+      "precision@5": 0.4,
+      "recall@5": 0.1818,
+      "f1@5": 0.25,
+      "precision@10": 0.4,
+      "recall@10": 0.3636,
+      "f1@10": 0.381,
+      "precision@20": 0.5,
+      "recall@20": 0.9091,
+      "f1@20": 0.6452,
+      "faithfulness": 0.0
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "MCR_002",
+    "question": "Quais são as finalidades do crédito rural?",
+    "category": "MCR",
+    "answer": "Segundo o documento \"Finanças E Crédito No Agro\" (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1, as finalidades do crédito rural são:\n\n* Permitir ao produtor operar sem depender exclusivamente do capital próprio (Trecho 3, p. 43)\n* Alinhar a aplicação dos insumos ao calendário ideal e impulsionar a produtividade (Trecho 3, p. 43)\n* Viabilizar tecnologias e práticas de alto rendimento (Trecho 3, p. 43)\n\nAlém disso, o documento também menciona que o crédito rural é estruturado em três grandes categorias funcionais: crédito de custeio, crédito de investimento e crédito de comercialização (Trecho 1, p. 41).\n\nÉ importante notar que as finalidades do crédito rural podem variar dependendo do tipo de crédito e da instituição financeira.",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 41,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 2.1427,
+        "text_preview": "nas métricas do próprio alvo e suas garantias diretas. \n9.3 Os tipos de crédito para o produtor rural \nNo contexto do agronegócio brasileiro, o crédito rural é estruturado em três grandes categorias \nfuncionais, cada uma com um papel específico na sustentação da atividade produtiva: crédito de \ncust..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 222,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 2.0098,
+        "text_preview": "rural. \n12.1 O contrato de crédito \nO contrato de crédito é o instrumento jurídico central que formaliza a concessão de recursos \nfinanceiros, bens ou insumos a um tomador, mediante condições previamente acordadas entre as \npartes. No contexto do agronegócio, esse contrato ganha contornos específico..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 43,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 1.0637,
+        "text_preview": "Importância estratégica \nO crédito de custeio é o coração financeiro do agronegócio. Ele permite ao produtor operar sem \ndepender exclusivamente do capital próprio, alinha a aplicação dos insumos ao calendário ideal e \nimpulsiona a produtividade ao viabilizar tecnologias e práticas de alto rendiment..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 289,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 0.7679,
+        "text_preview": "no contexto agrícola. \n13.1 O básico \n13.1.1 Operações de Crédito Agrícola \nUma operação de crédito agrícola é um contrato financeiro em que um agente (como banco, revenda \nou cooperativa) disponibiliza recursos para um produtor rural ou empresa do agro com o \ncompromisso de devolução futura, geralm..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 94,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 0.5938,
+        "text_preview": "plataformas financeiras, bureaus ou registros públicos. A rastreabilidade e a confiabilidade desses \ndados tornam o processo de análise mais robusto e defensável. \nEntre todos os documentos, os mais relevantes para a análise de crédito rural são: \n● A declaração do imposto de renda do produtor ou do..."
+      }
+    ],
+    "metrics": {
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.2,
+      "f1@1": 0.3333,
+      "precision@3": 0.6667,
+      "recall@3": 0.4,
+      "f1@3": 0.5,
+      "precision@5": 0.4,
+      "recall@5": 0.4,
+      "f1@5": 0.4,
+      "precision@10": 0.5,
+      "recall@10": 1.0,
+      "f1@10": 0.6667,
+      "precision@20": 0.3,
+      "recall@20": 1.2,
+      "f1@20": 0.48,
+      "faithfulness": 0.5806
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "MCR_003",
+    "question": "Quem pode ser beneficiário do crédito rural?",
+    "category": "MCR",
+    "answer": "De acordo com o Trecho 1 da Autorização Para Operar Credito Rural, as pessoas físicas e jurídicas de direito público ou privado, comprovadamente capacitadas técnica e operacionalmente, podem ser beneficiárias do crédito rural.\n\nAlém disso, o Trecho 3 da Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1, menciona que as instituições financeiras podem oferecer crédito diretamente ao produtor para aquisição de insumos, o que sugere que os próprios produtores rurais também podem ser beneficiários do crédito rural.\n\nNão há informações específicas sobre quem não pode ser beneficiário do crédito rural nos documentos fornecidos.",
+    "sources": [
+      {
+        "document": "Autorizacao Para Operar Credito Rural",
+        "page": 2,
+        "source_file": "autorizacao_para_operar_credito_rural.pdf",
+        "score": -0.4184,
+        "text_preview": "conformidade com a legislação e a regulamentação das operações de crédito rural contratadas por intermédio \ndos agentes de crédito rural; \nc) são aptos a exercerem a função de agentes de crédito rural as pessoas físicas e jurídicas de direito público ou \nprivado, comprovadamente capacitadas técnica ..."
+      },
+      {
+        "document": "Autorizacao Para Operar Credito Rural",
+        "page": 2,
+        "source_file": "autorizacao_para_operar_credito_rural.pdf",
+        "score": -1.7379,
+        "text_preview": "f) nenhum custo relativo à contratação e às atividades do agente de crédito pode ser repassado ao mutuário do \ncrédito rural, salvo no caso de despesas imprevistas causadas pelo próprio mutuário; \ng) quando o serviço de agente de crédito rural for prestado por entidade de assistência técnica e exten..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 367,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.8895,
+        "text_preview": "financiamento do agronegócio, mas representa uma parcela menor do total de insumos financiados, \nespecialmente fora das linhas subsidiadas.  \nEsse crédito pode vir de instituições públicas, como o Banco do Brasil, ou de bancos privados com \nforte presença no agro, como Bradesco, Santander e cooperat..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 70,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.3664,
+        "text_preview": "real do produtor. \nA análise patrimonial do produtor rural é uma das etapas centrais na avaliação de risco de crédito no \nagronegócio. Ela oferece uma visão sobre a base de ativos que sustenta a operação agrícola, sua \ncapacidade de absorver choques adversos, seu grau de independência financeira e a..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 43,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.427,
+        "text_preview": "Importância estratégica \nO crédito de custeio é o coração financeiro do agronegócio. Ele permite ao produtor operar sem \ndepender exclusivamente do capital próprio, alinha a aplicação dos insumos ao calendário ideal e \nimpulsiona a produtividade ao viabilizar tecnologias e práticas de alto rendiment..."
+      }
+    ],
+    "metrics": {
+      "mrr": 0.3333,
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "f1@1": 0.0,
+      "precision@3": 0.3333,
+      "recall@3": 0.125,
+      "f1@3": 0.1818,
+      "precision@5": 0.4,
+      "recall@5": 0.25,
+      "f1@5": 0.3077,
+      "precision@10": 0.5,
+      "recall@10": 0.625,
+      "f1@10": 0.5556,
+      "precision@20": 0.35,
+      "recall@20": 0.875,
+      "f1@20": 0.5,
+      "faithfulness": 0.4643
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "MCR_004",
+    "question": "O que é o Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)?",
+    "category": "MCR",
+    "answer": "O Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) é uma linha de crédito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) que visa financiar investimentos em máquinas, equipamentos e tecnologias para a produção de alimentos na agricultura familiar.\n\nFonte: Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1, p. 383",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 383,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 8.6067,
+        "text_preview": "anos e carência de até 14 meses. \nPronaf Mais Alimentos \nO Pronaf Mais Alimentos é uma linha de crédito do Programa Nacional de Fortalecimento da \nAgricultura Familiar (Pronaf) que visa financiar investimentos em máquinas, equipamentos e \ntecnologias para a produção de alimentos na agricultura famil..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 383,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.1805,
+        "text_preview": "unidades produtivas. O programa oferece crédito para a compra de máquinas, equipamentos, \nimplementos agrícolas e tecnologias que auxiliem na produção de alimentos, com o objetivo de \nmodernizar a infraestrutura das propriedades familiares, permitindo que os agricultores utilizem \ntecnologias mais e..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 383,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.2882,
+        "text_preview": "Moderfrota \nO Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados \n(Moderfrota) é uma das principais linhas de crédito para aquisição de máquinas agrícolas. Destinado \na produtores rurais com receita operacional bruta anual de até R$ 45 milhões, o programa financia \ntrat..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 384,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -3.6909,
+        "text_preview": "produtores rurais (pessoa física ou jurídica), cooperativas e cerealistas, desde que comprovem a \ncapacidade técnica e econômica do projeto. A linha financia obras civis, aquisição de equipamentos, \nprojetos técnicos e até sistemas de automação. \nProirriga – Programa de Financiamento à Agricultura I..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 42,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -3.9133,
+        "text_preview": "financia as despesas necessárias para a execução da atividade agropecuária em seu ciclo produtivo, \nou seja, o “giro” da lavoura ou da criação. Seu foco é claro: viabilizar a produção até a colheita ou \naté o abate, garantindo que o produtor tenha acesso, no momento certo, aos insumos e serviços que..."
+      }
+    ],
+    "metrics": {
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.1667,
+      "f1@1": 0.2857,
+      "precision@3": 1.0,
+      "recall@3": 0.5,
+      "f1@3": 0.6667,
+      "precision@5": 0.8,
+      "recall@5": 0.6667,
+      "f1@5": 0.7273,
+      "precision@10": 0.8,
+      "recall@10": 1.3333,
+      "f1@10": 1.0,
+      "precision@20": 0.45,
+      "recall@20": 1.5,
+      "f1@20": 0.6923,
+      "faithfulness": 0.7742
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "MCR_005",
+    "question": "Quais documentos são exigidos para obtenção de crédito rural?",
+    "category": "MCR",
+    "answer": "Para obter crédito rural, é necessário preencher os seguintes documentos:\n\n1. Declaração do imposto de renda do produtor ou do grupo familiar para aferir patrimônio, renda recorrente, endividamento declarado e consistência com a estrutura da operação (Fonte: Finanças E Crédito No Agro, p. 94).\n2. Anuência para consulta de registros de dívida junto ao Banco Central (via plataformas financeiras, bureaus ou registros públicos) (Fonte: Autorizacao Para Operar Credito Rural, p. 2).\n3. Contratos de arrendamento registrados em cartório (se possível) (Fonte: Finanças E Crédito No Agro, p. 94).\n\nEsses documentos são fundamentais para a análise de crédito rural e devem ser fornecidos pela instituição financeira contratante para avaliar a capacidade do produtor rural em pagar o crédito.",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 94,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 5.9574,
+        "text_preview": "plataformas financeiras, bureaus ou registros públicos. A rastreabilidade e a confiabilidade desses \ndados tornam o processo de análise mais robusto e defensável. \nEntre todos os documentos, os mais relevantes para a análise de crédito rural são: \n● A declaração do imposto de renda do produtor ou do..."
+      },
+      {
+        "document": "Autorizacao Para Operar Credito Rural",
+        "page": 2,
+        "source_file": "autorizacao_para_operar_credito_rural.pdf",
+        "score": 4.4759,
+        "text_preview": "I - preenchimento de dados cadastrais do proponente, juntando documentação comprobatória, em formato e \nmeio de envio determinado pela instituição financeira contratante; \nII - recepção, análise prévia e encaminhamento à instituição financeira contratante de propostas, projetos \ntécnicos, planos sim..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 94,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 3.5355,
+        "text_preview": "● Contratos de arrendamento registrados em cartório (se possível) \nNa análise de crédito, três documentos se destacam por fornecerem informações críticas sobre o \nprodutor rural. Veja o que cada um revela: \n1. Imposto de Renda (IRPF ou IRPJ) \n● Patrimônio declarado (terras, máquinas, imóveis, veícul..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 92,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 1.9816,
+        "text_preview": "e a condição fundiária; \nCadastro rural e regularidade fundiária - O aspecto fundiário é crítico na concessão de crédito \ncom garantias reais. Irregularidades nesses documentos podem inviabilizar garantias, atrasar \noperações e gerar risco jurídico relevante. A análise inclui: \n● CAR (Cadastro Ambie..."
+      },
+      {
+        "document": "Autorizacao Para Operar Credito Rural",
+        "page": 2,
+        "source_file": "autorizacao_para_operar_credito_rural.pdf",
+        "score": 1.7997,
+        "text_preview": "VI - guarda da documentação relativa à operação de crédito rural, na forma definida pela instituição \nfinanceira contratante, na qualidade de fiel depositário, observado o prazo regulamentar, em dossiê \nespecífico para cada operação contratada; \ne) as atribuições e as atividades do agente de crédito..."
+      }
+    ],
+    "metrics": {
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.3333,
+      "f1@1": 0.5,
+      "precision@3": 0.6667,
+      "recall@3": 0.6667,
+      "f1@3": 0.6667,
+      "precision@5": 0.6,
+      "recall@5": 1.0,
+      "f1@5": 0.75,
+      "precision@10": 0.4,
+      "recall@10": 1.3333,
+      "f1@10": 0.6154,
+      "precision@20": 0.25,
+      "recall@20": 1.6667,
+      "f1@20": 0.4348,
+      "faithfulness": 0.6957
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "SCR_001",
+    "question": "O que é o Sistema de Informações de Crédito (SCR)?",
+    "category": "SCR",
+    "answer": "[Fonte: Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1, p. 94]\n\nO Sistema de Informações de Crédito (SCR) é fundamental para verificar o grau real de endividamento, estrutura de prazos e relacionamento com o sistema financeiro, além de mapear obrigações assumidas, garantias concedidas e compromissos com terceiros vinculados à produção.",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 94,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -0.1047,
+        "text_preview": "SCR/SISBACEN) e os registros de CPRs emitidas e recebidas: fundamental para verificar \no grau real de endividamento, estrutura de prazos e relacionamento com o sistema financeiro, \nalém de mapear obrigações assumidas, garantias concedidas e compromissos com terceiros \nvinculados à produção. \n● Certi..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 34,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -0.5332,
+        "text_preview": "● Acesso ao SCR (Sistema de Crédito do Banco Central); \n● Referências comerciais cruzadas com fornecedores e clientes. \nÉ importante diferenciar “caráter” de “capacidade”. Um tomador pode ter excelente caráter, mas estar \nmal financeiramente – e, portanto, representar risco de inadimplência por falt..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 13,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -0.81,
+        "text_preview": "(Serasa, Boa Vista, SPC), que concentram dados sobre histórico de pagamento, dívidas em aberto, \nlimites contratados e atrasos registrados. \nA análise de crédito no Brasil tende a ser reativa e conservadora, priorizando informações passadas \npara projetar o comportamento futuro do consumidor. Fatore..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 25,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.1244,
+        "text_preview": "em tempo real. Bancos e plataformas de crédito utilizam com frequência indicadores como o DSCR \n(Debt Service Coverage Ratio), Current Ratio, Working Capital Needs, entre outros. A \nautomatização da análise, com integração direta aos ERPs das empresas ou plataformas de \ncontabilidade, permite decisõ..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 237,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.6736,
+        "text_preview": "CERC – Central de Recebíveis \n● Especializada em registro de títulos de crédito com garantias (inclusive CPRs). \n● Forte integração com plataformas digitais de crédito. \n● Suporte para cessão de crédito, vinculação de garantias e rastreabilidade. \nB3 – Bolsa de Valores do Brasil \n● Possui plataforma..."
+      }
+    ],
+    "metrics": {
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.0556,
+      "f1@1": 0.1053,
+      "precision@3": 1.0,
+      "recall@3": 0.1667,
+      "f1@3": 0.2857,
+      "precision@5": 1.0,
+      "recall@5": 0.2778,
+      "f1@5": 0.4348,
+      "precision@10": 1.0,
+      "recall@10": 0.5556,
+      "f1@10": 0.7143,
+      "precision@20": 0.95,
+      "recall@20": 1.0556,
+      "f1@20": 1.0,
+      "faithfulness": 0.7241
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "SCR_002",
+    "question": "Como o produtor rural pode consultar suas informações no SCR?",
+    "category": "SCR",
+    "answer": "Não encontrei essa informação nos documentos disponíveis.",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 96,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 0.442,
+        "text_preview": "10.2.2 Ficha-Padrão de Análise Cadastral e Técnica – Produtor \nRural \nNa sequência apresentamos uma sugestão de ficha de produtor, para o levantamento completo das \ninformações de crédito. \n \n1. Identificação e Estrutura Jurídica \n● \nNome do produtor / Razão social: \n● \nCPF / CNPJ: \n● \nTipo societár..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 70,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -0.2942,
+        "text_preview": "real do produtor. \nA análise patrimonial do produtor rural é uma das etapas centrais na avaliação de risco de crédito no \nagronegócio. Ela oferece uma visão sobre a base de ativos que sustenta a operação agrícola, sua \ncapacidade de absorver choques adversos, seu grau de independência financeira e a..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 91,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -0.496,
+        "text_preview": "Crédito e Finanças no Agronegócio Brasileiro \n \n \nÉ proibida a reprodução deste material \n91 \n              \nA ficha de cadastro é um instrumento estruturado utilizado para reunir, organizar e padronizar as \ninformações essenciais sobre o produtor rural no processo de análise de crédito. Ela funcion..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 260,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.1029,
+        "text_preview": "fazenda, matrícula do imóvel, se possível) e características relevantes da produção; \n2. Solicitar ao cartório competente uma certidão de ônus ou gravames sobre aquela área ou \nprodução. Esse documento informa se há outros registros de penhor já existentes, suas datas, \npartes envolvidas e posição j..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 94,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.3092,
+        "text_preview": "● Contratos de arrendamento registrados em cartório (se possível) \nNa análise de crédito, três documentos se destacam por fornecerem informações críticas sobre o \nprodutor rural. Veja o que cada um revela: \n1. Imposto de Renda (IRPF ou IRPJ) \n● Patrimônio declarado (terras, máquinas, imóveis, veícul..."
+      }
+    ],
+    "metrics": {
+      "mrr": 0.25,
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "f1@1": 0.0,
+      "precision@3": 0.0,
+      "recall@3": 0.0,
+      "f1@3": 0.0,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "f1@5": 0.3333,
+      "precision@10": 0.1,
+      "recall@10": 1.0,
+      "f1@10": 0.1818,
+      "precision@20": 0.1,
+      "recall@20": 2.0,
+      "f1@20": 0.1905,
+      "faithfulness": 0.25
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "IRPF_001",
+    "question": "Como declarar dívidas de crédito rural no Imposto de Renda Pessoa Física?",
+    "category": "IRPF",
+    "answer": "Para declarar dívidas de crédito rural no Imposto de Renda Pessoa Física, o produtor deve apresentar a declaração do imposto de renda do produtor ou do grupo familiar, que permite aferir patrimônio, renda recorrente, endividamento declarado e consistência com a estrutura da operação.\n\nFonte: Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1, p. 94.\n\nAlém disso, é importante considerar a estrutura da dívida e a capacidade real de cumprir as obrigações com os próprios recursos, como se trata no artigo 10.1.8 do documento.\n\nFonte: Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1, p. 79.\n\nÉ importante lembrar que a declaração de dívidas de crédito rural no Imposto de Renda Pessoa Física deve ser feita com base nas informações disponíveis e em conformidade com as regras do imposto.",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 94,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 0.0021,
+        "text_preview": "plataformas financeiras, bureaus ou registros públicos. A rastreabilidade e a confiabilidade desses \ndados tornam o processo de análise mais robusto e defensável. \nEntre todos os documentos, os mais relevantes para a análise de crédito rural são: \n● A declaração do imposto de renda do produtor ou do..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 79,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.419,
+        "text_preview": "comprometer a tomada de decisão do financiador. \n10.1.8 Endividamento \nA análise do endividamento é uma das etapas mais sensíveis e determinantes na avaliação do risco \nde crédito do produtor rural. Trata-se de medir até que ponto a operação está financiada com capital \nde terceiros e qual é a sua c..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 276,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.3706,
+        "text_preview": "● Cédulas de Produto Rural (CPR); \n● Notas promissórias; \n● Duplicatas; \n● Letras de câmbio e cheques. \nO avalista é a pessoa física ou jurídica que se compromete a pagar a obrigação caso o devedor \nprincipal não o faça, assumindo responsabilidade direta e solidária. O aval é regido pelas regras do ..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 85,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.4249,
+        "text_preview": "1. Dívida total ÷ Área cultivada = R$/ha \n2. Comparar o resultado com o limite de R$ 3.000/ha \nExemplo: \n● Um produtor com 1.000 ha e R$4.500.000,00 em dívidas está com R$4.500/ha de exposição. \n● Isso ultrapassa o parâmetro de referência e merece análise detalhada. \nEssa análise não substitui a aná..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 270,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.8108,
+        "text_preview": "2. Em caso de não pagamento, requerer ao cartório a consolidação da propriedade em seu \nnome; \n3. Realizar a venda pública do imóvel, aplicando os recursos ao pagamento da dívida; \n4. Caso haja valor excedente, ele é devolvido ao devedor. \nEsse modelo reduz significativamente o tempo e o custo da re..."
+      }
+    ],
+    "metrics": {
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.25,
+      "f1@1": 0.4,
+      "precision@3": 0.3333,
+      "recall@3": 0.25,
+      "f1@3": 0.2857,
+      "precision@5": 0.4,
+      "recall@5": 0.5,
+      "f1@5": 0.4444,
+      "precision@10": 0.3,
+      "recall@10": 0.75,
+      "f1@10": 0.4286,
+      "precision@20": 0.25,
+      "recall@20": 1.25,
+      "f1@20": 0.4167,
+      "faithfulness": 0.5833
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "IRPF_002",
+    "question": "Qual o código para declarar financiamento rural no IRPF?",
+    "category": "IRPF",
+    "answer": "Não encontrei essa informação nos documentos disponíveis.",
+    "sources": [
+      {
+        "document": "Autorizacao Para Operar Credito Rural",
+        "page": 1,
+        "source_file": "autorizacao_para_operar_credito_rural.pdf",
+        "score": -1.4304,
+        "text_preview": "acompanhado de declaração, firmada por administradores cuja representatividade seja reconhecida pelo estatuto \nsocial, de que a instituição atende as exigências estabelecidas no item 1. \n4 - As exigências estabelecidas no item 1 podem ser dispensadas para as instituições que desejarem operar \nexclus..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 94,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.1021,
+        "text_preview": "plataformas financeiras, bureaus ou registros públicos. A rastreabilidade e a confiabilidade desses \ndados tornam o processo de análise mais robusto e defensável. \nEntre todos os documentos, os mais relevantes para a análise de crédito rural são: \n● A declaração do imposto de renda do produtor ou do..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 92,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.658,
+        "text_preview": "econômica. Dentre os principais, destacam-se: \n● Informes de IRPF/IRPJ: ajudam a entender o lucro declarado, a movimentação financeira, \na existência de outras fontes de renda e o vínculo de bens com a pessoa física ou jurídica; \n● Evidências da área produtiva; \nSe possível, também incluir: \n● Notas..."
+      },
+      {
+        "document": "Autorizacao Para Operar Credito Rural",
+        "page": 2,
+        "source_file": "autorizacao_para_operar_credito_rural.pdf",
+        "score": -2.8181,
+        "text_preview": "VI - guarda da documentação relativa à operação de crédito rural, na forma definida pela instituição \nfinanceira contratante, na qualidade de fiel depositário, observado o prazo regulamentar, em dossiê \nespecífico para cada operação contratada; \ne) as atribuições e as atividades do agente de crédito..."
+      },
+      {
+        "document": "Autorizacao Para Operar Credito Rural",
+        "page": 2,
+        "source_file": "autorizacao_para_operar_credito_rural.pdf",
+        "score": -3.062,
+        "text_preview": "do Programa de Garantia da Atividade Agropecuária (Proagro) e das especificidades relacionadas ao \nprograma ou à linha de crédito objeto do financiamento; \nIV - realização de trabalho de fiscalização, sob a integral responsabilidade da instituição financeira \ncontratante, desde que o agente de crédi..."
+      }
+    ],
+    "metrics": {
+      "mrr": 0.2,
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "f1@1": 0.0,
+      "precision@3": 0.0,
+      "recall@3": 0.0,
+      "f1@3": 0.0,
+      "precision@5": 0.2,
+      "recall@5": 0.3333,
+      "f1@5": 0.25,
+      "precision@10": 0.2,
+      "recall@10": 0.6667,
+      "f1@10": 0.3077,
+      "precision@20": 0.15,
+      "recall@20": 1.0,
+      "f1@20": 0.2609,
+      "faithfulness": 0.25
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "GERAL_001",
+    "question": "Qual a diferença entre crédito de custeio e crédito de investimento rural?",
+    "category": "GERAL",
+    "answer": "De acordo com o trecho 1 da Fonte: Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1, Página: 41, os três tipos de crédito rural são:\n\n- Crédito de custeio\n- Crédito de investimento\n- Crédito de comercialização\n\nNão encontrei informações específicas sobre a diferença entre o crédito de custeio e o crédito de investimento em nenhum dos trechos fornecidos.",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 41,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 0.9746,
+        "text_preview": "nas métricas do próprio alvo e suas garantias diretas. \n9.3 Os tipos de crédito para o produtor rural \nNo contexto do agronegócio brasileiro, o crédito rural é estruturado em três grandes categorias \nfuncionais, cada uma com um papel específico na sustentação da atividade produtiva: crédito de \ncust..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 42,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 0.485,
+        "text_preview": "para qualquer instituição ou profissional que atue na concessão, análise ou estruturação de operações \nfinanceiras no agro. Mais adiante, nos módulos sobre estruturação de crédito rural e risco por \ncultura, exploraremos como esses tipos de crédito se aplicam na prática em diferentes sistemas \nprodu..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 45,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -0.5168,
+        "text_preview": "eficiência ou valor agregado. \nEm um cenário de transformação tecnológica acelerada no agro, o crédito de investimento passa a ser \nnão apenas uma oportunidade de expansão, mas uma ferramenta de sobrevivência competitiva. \n9.3.3 O crédito de comercialização \nO crédito de comercialização é uma modali..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 251,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -0.8812,
+        "text_preview": "● Alienação fiduciária de grãos: transfere a propriedade fiduciária do produto ao credor até o \npagamento da dívida. É mais forte que o penhor e tem execução extrajudicial facilitada. \n● Penhor de máquinas e equipamentos: muito usado em operações de investimento. O bem \ncontinua em posse do devedor,..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 222,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -1.3404,
+        "text_preview": "rural. \n12.1 O contrato de crédito \nO contrato de crédito é o instrumento jurídico central que formaliza a concessão de recursos \nfinanceiros, bens ou insumos a um tomador, mediante condições previamente acordadas entre as \npartes. No contexto do agronegócio, esse contrato ganha contornos específico..."
+      }
+    ],
+    "metrics": {
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.2,
+      "f1@1": 0.3333,
+      "precision@3": 1.0,
+      "recall@3": 0.6,
+      "f1@3": 0.75,
+      "precision@5": 0.8,
+      "recall@5": 0.8,
+      "f1@5": 0.8,
+      "precision@10": 0.5,
+      "recall@10": 1.0,
+      "f1@10": 0.6667,
+      "precision@20": 0.4,
+      "recall@20": 1.6,
+      "f1@20": 0.64,
+      "faithfulness": 0.4848
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "GERAL_002",
+    "question": "O que é o Plano Safra e como ele influencia o crédito rural?",
+    "category": "GERAL",
+    "answer": "Não encontrei informações sobre o Plano Safra nos trechos fornecidos. A informação sobre o Plano Safra não está presente nas páginas 43 a 70 do documento \"Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1\".",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 43,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.5959,
+        "text_preview": "Importância estratégica \nO crédito de custeio é o coração financeiro do agronegócio. Ele permite ao produtor operar sem \ndepender exclusivamente do capital próprio, alinha a aplicação dos insumos ao calendário ideal e \nimpulsiona a produtividade ao viabilizar tecnologias e práticas de alto rendiment..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 63,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -2.8925,
+        "text_preview": "e perda de confiança institucional. \nA onda de RJs no agro é um alerta vermelho para todo o ecossistema de crédito rural. Ela escancara \na fragilidade de modelos de negócios alavancados, a necessidade de profissionalização da governança \ne a urgência de melhorar as práticas de originação e formaliza..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 222,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -3.1884,
+        "text_preview": "Um bom contrato de crédito no agro deve ser claro, objetivo e tecnicamente robusto. Ele precisa \nestabelecer com precisão o valor concedido, a finalidade dos recursos, as condições de pagamento \n(prazo, indexador, juros, forma de amortização), eventuais carências, encargos por atraso e \nprocedimento..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 70,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -3.2043,
+        "text_preview": "real do produtor. \nA análise patrimonial do produtor rural é uma das etapas centrais na avaliação de risco de crédito no \nagronegócio. Ela oferece uma visão sobre a base de ativos que sustenta a operação agrícola, sua \ncapacidade de absorver choques adversos, seu grau de independência financeira e a..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 41,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -3.4471,
+        "text_preview": "nas métricas do próprio alvo e suas garantias diretas. \n9.3 Os tipos de crédito para o produtor rural \nNo contexto do agronegócio brasileiro, o crédito rural é estruturado em três grandes categorias \nfuncionais, cada uma com um papel específico na sustentação da atividade produtiva: crédito de \ncust..."
+      }
+    ],
+    "metrics": {
+      "mrr": 0.3333,
+      "precision@1": 0.0,
+      "recall@1": 0.0,
+      "f1@1": 0.0,
+      "precision@3": 0.3333,
+      "recall@3": 0.5,
+      "f1@3": 0.4,
+      "precision@5": 0.2,
+      "recall@5": 0.5,
+      "f1@5": 0.2857,
+      "precision@10": 0.1,
+      "recall@10": 0.5,
+      "f1@10": 0.1667,
+      "precision@20": 0.15,
+      "recall@20": 1.5,
+      "f1@20": 0.2727,
+      "faithfulness": 0.2857
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  },
+  {
+    "question_id": "GERAL_003",
+    "question": "O que são garantias exigidas no crédito rural?",
+    "category": "GERAL",
+    "answer": "Segundo a Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1, as garantias exigidas no crédito rural são:\n\n*   Reais: não há informações específicas sobre o que são garantias reais.\n*   Pessoais: não há informações específicas sobre o que são garantias pessoais.\n*   Contratuais: não há informações específicas sobre o que são garantias contratuais.\n*   Fiduciárias: não há informações específicas sobre o que são garantias fiduciárias.\n\nNo entanto, é mencionado que as garantias podem ser classificadas em reais, pessoais, contratuais ou fiduciárias.",
+    "sources": [
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 250,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 5.146,
+        "text_preview": "FIDCs). A formalização adequada das garantias é, portanto, um requisito para o bom funcionamento \nde toda a cadeia de financiamento rural. \nFunções principais das garantias \nAs garantias exercem, basicamente, cinco funções centrais nos contratos de crédito: \n1. Redução do risco da operação: uma boa ..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 250,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 2.9989,
+        "text_preview": "propenso a cumprir os termos pactuados. É um incentivo claro à adimplência. \n5. Sinalização ao mercado: contratos com garantias bem estruturadas são mais confiáveis e, \npor isso, mais facilmente transferíveis, negociáveis ou financiáveis por terceiros. \nTipos de garantias no crédito rural \nAs garant..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 272,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": 0.1632,
+        "text_preview": "A fazenda já está comprometida com garantias antigas \nEste é o fator mais decisivo: quase toda propriedade rural de porte médio ou grande já foi utilizada \ncomo garantia em uma operação de longo prazo. Isso inclui: \n● Financiamentos de custeio via Pronaf ou Pronamp; \n● Crédito rural bancário de inve..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 41,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -0.1897,
+        "text_preview": "nas métricas do próprio alvo e suas garantias diretas. \n9.3 Os tipos de crédito para o produtor rural \nNo contexto do agronegócio brasileiro, o crédito rural é estruturado em três grandes categorias \nfuncionais, cada uma com um papel específico na sustentação da atividade produtiva: crédito de \ncust..."
+      },
+      {
+        "document": "Finanças E Crédito No Agro (Módulos 9 A 13) V1.1 (20250709) Rev-Marden Proplivro Impressao2107 Capa 1",
+        "page": 92,
+        "source_file": "Finanças e crédito no agro (módulos 9 a 13) V1.1 (20250709)_rev-Marden_propLivro_impressao2107_capa 1.pdf",
+        "score": -0.2441,
+        "text_preview": "e a condição fundiária; \nCadastro rural e regularidade fundiária - O aspecto fundiário é crítico na concessão de crédito \ncom garantias reais. Irregularidades nesses documentos podem inviabilizar garantias, atrasar \noperações e gerar risco jurídico relevante. A análise inclui: \n● CAR (Cadastro Ambie..."
+      }
+    ],
+    "metrics": {
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.0714,
+      "f1@1": 0.1333,
+      "precision@3": 1.0,
+      "recall@3": 0.2143,
+      "f1@3": 0.3529,
+      "precision@5": 1.0,
+      "recall@5": 0.3571,
+      "f1@5": 0.5263,
+      "precision@10": 0.9,
+      "recall@10": 0.6429,
+      "f1@10": 0.75,
+      "precision@20": 0.7,
+      "recall@20": 1.0,
+      "f1@20": 0.8235,
+      "faithfulness": 0.3778
+    },
+    "n_retrieved": 20,
+    "n_reranked": 5
+  }
+]

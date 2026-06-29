@@ -1,0 +1,122 @@
+\section{Results}\label{sec:results}
+
+This section presents the results obtained over the course of the development of the work, organized according to the five specific objectives defined in Section~\ref{sec:intro}.
+
+\paragr{Structured Documentary Corpus} A documentary \textit{corpus} was built, composed of official sources from the rural credit domain in Brazil. The selected documents include the Rural Credit Manual (MCR), represented by its authorization resolution to operate rural credit, technical booklets on operating credit, commercialization, and working capital, in addition to the educational material \textit{Finanças e Crédito no Agronegócio Brasileiro} (Modules 9 to 13), published by CNA/SENAR. After collection, all the documents were converted to raw text via PyMuPDF, segmented into \textit{chunks} of up to 512 characters with an overlap of 64 characters, and enriched with traceability metadata (source, page, and unique identifier). The resulting corpus totals 20 \textit{chunks} stored in JSON format, constituting the knowledge base on which the RAG pipeline operates.
+
+\paragr{RAG Pipeline with Semantic Retrieval and Reranking} In fulfillment of the second specific objective, a complete RAG pipeline with two retrieval stages was implemented. In the first stage, all the \textit{chunks} of the corpus were transformed into vectors by the \texttt{paraphrase-multilingual-mpnet-base-v2} model and indexed with FAISS (\textit{IndexFlatIP} with \textit{IndexIDMap2}), enabling semantic similarity searches with inner product over L2-normalized vectors. In the second stage, the 20 retrieved \textit{chunks} are submitted to the \textit{cross-encoder} model \texttt{mmarco-mMiniLMv2-L12-H384-v1}, which re-ranks the \textit{(question, excerpt)} pairs and returns the 5 most relevant to the generator.
+
+The results of the experimental evaluation confirm the effectiveness of this combination. Table~\ref{tab:metrics_global} presents the average metrics calculated over the \textit{benchmark} of 61 questions, evaluated by the RAGAS method with Groq as the LLM judge. The system achieved an MRR of 0.7181, indicating that the first relevant excerpt appears, on average, within the first two positions of the ranking. Precision@5 was 0.5333 and Recall@5 was 0.5222, with an F1@5 of 0.4591. When extending to $k=10$, Recall rises to 0.8142, showing that the vast majority of relevant excerpts are retrieved when the first ten results are considered. At higher values of $k$, Recall approaches its upper bound. Since the metric is estimated by the judgment of the LLM judge, any values that marginally exceed 1.0 are truncated at this ceiling, since Recall, by definition, represents a proportion in the interval $[0, 1]$.
+
+\begin{table}[tb]
+\centering
+\caption{Average retrieval metrics, 61 questions.}
+\label{tab:metrics_global}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{k} & \textbf{Precision@k} & \textbf{Recall@k} & \textbf{F1@k} & \textbf{MRR} \\
+\midrule
+1  & 0.5833 & 0.1064 & 0.1742 & \multirow{4}{*}{0.7181} \\
+3  & 0.5556 & 0.2928 & 0.3527 & \\
+5  & 0.5333 & 0.5222 & 0.4591 & \\
+10 & 0.4750 & 0.8142 & 0.5362 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:metrics_categoria} details the results of the most relevant \textit{benchmark} categories in the rural credit context. Questions from the GENERAL and MCR categories obtained the best average performances, whereas questions from the IRPF category presented lower metrics, a reflection of the absence of specific Federal Revenue Service normative documents in the current corpus.
+%
+Figure~\ref{fig:metrics_plot} illustrates the retrieval metrics for different values of $k$, showing the growth of Recall as $k$ increases and the relative stability of Precision in the first results.
+
+\begin{table}[tb]
+\centering
+\caption{Average metrics by category — Precision@5, Recall@5, F1@5, and MRR.}
+\label{tab:metrics_categoria}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Category} & \textbf{P@5} & \textbf{R@5} & \textbf{F1@5} & \textbf{MRR} \\
+\midrule
+MCR     & 0.52 & 0.50 & 0.49 & 0.77 \\
+SCR     & 0.60 & 0.64 & 0.38 & 0.63 \\
+IRPF    & 0.30 & 0.42 & 0.35 & 0.60 \\
+GENERAL & 0.67 & 0.55 & 0.54 & 0.78 \\
+\midrule
+\textbf{Average} & \textbf{0.53} & \textbf{0.52} & \textbf{0.46} & \textbf{0.72} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\begin{figure}[tb]
+    \centering
+    % Copy the file data/evaluation/metrics_plot.png to img/
+    \includegraphics[width=\textwidth]{img/figura2_metricas_truncadas.jpg}
+    \caption{Retrieval metrics of the RAG system for different values of $k$.}
+    \label{fig:metrics_plot}
+\end{figure}
+
+\paragr{Integration of Multiple LLM Providers} In fulfillment of the third specific
+objective, three language model providers with free access were integrated:
+Ollama, for local execution without dependence on an internet connection or
+API keys; Groq, a cloud service with models from the LLaMA family; and Mistral AI,
+a cloud service with proprietary and open-source models. The choice of three
+distinct providers had a dual motivation: to cover complementary usage scenarios, such as
+local and offline execution (Ollama) and high-performance cloud execution (Groq and
+Mistral AI), and to enable the direct comparison of the responses of different models
+to the same question, demonstrating that the architecture does not depend on a specific
+provider. Regarding the implementation, the integration adopted the \textit{Strategy}
+design pattern: a common interface was defined for response generation, and each
+provider was encapsulated as a concrete strategy that implements it. In this way,
+the rest of the system interacts only with this interface, without knowing the details of
+each provider, which allows switching between models transparently and adding
+new providers without altering the existing code. Each provider supports synchronous
+and \textit{streaming}-mode response generation, maintaining consistency in behavior
+regardless of the model used. Figure~\ref{fig:comparison_plot} compares the
+performance of the three providers across the evaluated metrics.
+
+\begin{figure}[tb]
+    \centering
+    \includegraphics[width=\textwidth]{img/figura3_provedores.png}
+    \caption{Comparison of metrics among the Ollama, Groq, and Mistral providers.}
+    \label{fig:comparison_plot}
+\end{figure}
+
+\paragr{Interactive Chat Interface} In fulfillment of the fourth specific objective, a chat interface was developed with Streamlit that offers two modes of operation. In \textbf{single-model mode}, the user selects one of the three available providers and receives the response in real time by means of \textit{streaming}, with progressive display of the generated tokens and presentation of the documentary sources at the end of the response. In \textbf{comparative mode}, the same question is sent simultaneously to multiple models selected by the user, with parallel execution via \textit{threads}; the responses are displayed side by side in dynamic columns, allowing the direct comparison of the content and quality of each model. For each response, the interface displays the corpus excerpts that grounded the generation, with an indication of the source, page number, and relevance score assigned by the \textit{cross-encoder}. Figure~\ref{fig:interface} illustrates the assistant's interface in operation.
+
+\begin{figure}[tb]
+    \centering
+    \includegraphics[width=\textwidth]{img/assistente.png}
+    \caption{Interactive Interface of the IA.CRED Rural Credit Assistant}
+    \label{fig:interface}
+\end{figure}
+
+\paragr{Experimental Evaluation of the System} In fulfillment of the fifth specific
+objective, the system was evaluated by means of a \textit{benchmark} of 61 questions
+representative of the rural credit domain, distributed across nine thematic categories
+(MCR, SCR, IRPF, AUTHORIZATION, FUNCAFÉ, ANALYSIS, INSTRUMENTS, GUARANTEES, and GENERAL),
+adopting the RAGAS method \cite{ragas} with Groq as the LLM judge. Groq was selected
+for presenting the lowest average response time in the comparative tests carried out in the
+interactive interface, which ensures greater efficiency in the execution of the 183 calls to
+the judge required to evaluate the complete set (three per question: faithfulness,
+context precision, and context recall). The results of this evaluation are presented in
+aggregate form in Table~\ref{tab:metrics_global} and detailed by thematic category
+in Table~\ref{tab:metrics_categoria}.
+
+The evaluation revealed distinct behaviors according to the coverage of the corpus. As
+Table~\ref{tab:metrics_categoria} shows, questions whose topics were
+directly covered by the indexed documents obtained superior performance in
+Precision@5 and Recall@5, while categories with less representation in the corpus, such as
+IRPF and SCR, presented inferior metrics, a reflection of the absence of complete
+normative documents from the Federal Revenue Service and the Central Bank. In contrast, questions
+about non-indexed topics resulted in a grounded refusal response ---
+``Não encontrei essa informação nos documentos disponíveis'' (``I did not find this information in the available documents'') ---,
+behavior that is expected
+and desirable in a RAG system that prioritizes traceability over speculative generation.
+
+These results characterize the behavior of the RAG pipeline in the domain covered by the
+current corpus, with an MRR of 0.72 and an average F1@5 of 0.46 (Table~\ref{tab:metrics_categoria}), and indicate that its response capacity varies
+proportionally to the breadth of the indexed documents. The adoption of the RAGAS method
+made it possible to measure the quality of retrieval and generation semantically without depending
+on manual relevance annotations, dispensing with the lexical matching required by
+traditional approaches.

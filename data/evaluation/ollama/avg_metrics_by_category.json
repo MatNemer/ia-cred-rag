@@ -1,0 +1,65 @@
+{
+  "ANALISE": {
+    "precision@5": 0.72,
+    "recall@5": 0.785,
+    "f1@5": 0.741,
+    "mrr": 0.72,
+    "faithfulness": 0.69
+  },
+  "AUTORIZACAO": {
+    "precision@5": 0.7571,
+    "recall@5": 0.6786,
+    "f1@5": 0.7088,
+    "mrr": 0.7571,
+    "faithfulness": 0.5286
+  },
+  "FUNCAFE": {
+    "precision@5": 0.8,
+    "recall@5": 0.7,
+    "f1@5": 0.7397,
+    "mrr": 0.8,
+    "faithfulness": 0.6833
+  },
+  "GARANTIAS": {
+    "precision@5": 0.7167,
+    "recall@5": 0.675,
+    "f1@5": 0.6873,
+    "mrr": 0.7167,
+    "faithfulness": 0.6667
+  },
+  "GERAL": {
+    "precision@5": 0.5192,
+    "recall@5": 0.6962,
+    "f1@5": 0.5578,
+    "mrr": 0.5192,
+    "faithfulness": 0.4769
+  },
+  "INSTRUMENTOS": {
+    "precision@5": 0.84,
+    "recall@5": 0.82,
+    "f1@5": 0.8287,
+    "mrr": 0.84,
+    "faithfulness": 0.82
+  },
+  "IRPF": {
+    "precision@5": 0.2667,
+    "recall@5": 0.7333,
+    "f1@5": 0.2667,
+    "mrr": 0.2667,
+    "faithfulness": 0.7
+  },
+  "MCR": {
+    "precision@5": 0.65,
+    "recall@5": 0.7667,
+    "f1@5": 0.6702,
+    "mrr": 0.65,
+    "faithfulness": 0.75
+  },
+  "SCR": {
+    "precision@5": 0.7,
+    "recall@5": 0.7333,
+    "f1@5": 0.7161,
+    "mrr": 0.7,
+    "faithfulness": 0.6
+  }
+}
