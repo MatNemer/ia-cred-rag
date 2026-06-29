@@ -7,3 +7,9 @@ venv/
 *.egg-info/
 .ipynb_checkpoints/
 .DS_Store
+
+# Drafts kept locally, not published
+/TCC_Ingles/
+/TCC___Matheus/
+/_KDMiLe_26____TCC_Matheus_Nemer/
+/defesa/
